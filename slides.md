@@ -3663,7 +3663,7 @@ color: white
 </div>
 <div v-click class="p-2 pl-4 rounded-lg border-2 border-slate-200 bg-white">
 
-**Razonamiento causal de varios pasos:** en las tareas 3.2 y 3.3 la cobertura quedó cerca de cero en todas las configuraciones.
+**Razonamiento causal de varios pasos:** en las tareas que exigen más pasos de razonamiento, la cobertura quedó cerca de cero en todas las configuraciones.
 
 </div>
 <div v-click class="p-2 pl-4 rounded-lg border-2 border-slate-200 bg-white">
@@ -4004,7 +4004,7 @@ color: white
 
 :: title ::
 
-# Discovera: un agente con flujo fijo
+# Discovera: un agente con flujo estructurado
 
 :: content ::
 
@@ -4123,7 +4123,7 @@ No elimina alucinaciones ni valida causalidad. Sus hipótesis requieren experime
 
 <div v-click class="mt-3 p-3 rounded-lg bg-sky-50 border-l-4 border-sky-500 text-sm">
 
-**Conexión con la teoría:** la evaluación de la sección anterior se hace con juicio experto, no con un juez LLM. La seguridad se apoya en verificar cada cifra contra una herramienta, y aun así no elimina alucinaciones.
+**Conexión con la teoría:** la referencia contra la que se evalúa es el informe de un experto, no la opinión de otro modelo. La seguridad se apoya en verificar cada cifra contra una herramienta, y aun así no elimina alucinaciones.
 
 </div>
 
@@ -4156,7 +4156,7 @@ color: white
 </div>
 <div v-click class="p-2 pl-4 rounded-lg border-2 border-slate-200 bg-white">
 
-**3.** El diseño del flujo de trabajo importa tanto como el modelo elegido.
+**3.** El diseño del flujo de trabajo importa más que el modelo elegido: en este caso, unas dos veces más.
 
 </div>
 <div v-click class="p-2 pl-4 rounded-lg border-2 border-slate-200 bg-white">
